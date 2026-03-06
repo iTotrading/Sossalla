@@ -46,7 +46,7 @@ FRAMES = [
 MUSIC = ["♩", "♪", "♫", "♬", "♭", "♯"]
 
 def clear():
-    os.system("clear" if os.name == "posix" else "cls")
+    os.system("clear 2>/dev/null" if os.name == "posix" else "cls")
 
 def dance(rounds=3):
     beat = 0
